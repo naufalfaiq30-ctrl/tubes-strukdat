@@ -11,7 +11,7 @@ string konversiPredikat(float rata) {
     } else if (rata >= 55.0f) {
         predikat = "D";
     }
-    return predika;
+    return predikat;
 }
 
 void tambahSiswa(ListKelas &LK, BST &T, string kodeKelas, Siswa s) {
