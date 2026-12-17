@@ -10,7 +10,40 @@ using namespace std;
 I.S. : LK dan T kosong
 F.S. : Terisi data awal beberapa kelas dan siswa untuk pengujian program
 */
+void isiDataAwal(ListKelas &LK, BST &T) {
+    Kelas k1;
+    k1.kode = "10A";
+    k1.tingkat = 10;
+    k1.wali = "Bu Ani";
+    k1.kapasitas = 3;
+    k1.jumlah = 0;
+    insertLastKelas(LK, alokasiKelas(k1));
 
+    Kelas k2;
+    k2.kode = "10B";
+    k2.tingkat = 10;
+    k2.wali = "Pak Rian";
+    k2.kapasitas = 2;
+    k2.jumlah = 0;
+    insertLastKelas(LK, alokasiKelas(k2));
+
+    Siswa s1;
+    s1.nis = "101";
+    s1.nama = "Raka";
+    s1.tugas = 85;
+    s1.uts = 88;
+    s1.uas = 90;
+    s1.rata = 0;
+    tambahSiswa(LK, T, "10A", s1);
+
+    Siswa s2;
+    s2.nis = "102";
+    s2.nama = "Dimas";
+    s2.tugas = 65;
+    s2.uts = 70;
+    s2.uas = 68;
+    s2.rata = 0;
+    tambahSiswa(LK, T, "10B", s2);
 }
 
 int main() {
